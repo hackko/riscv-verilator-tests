@@ -358,7 +358,7 @@ trazas); solo cambian los ciclos. Con `--bug 1` algo debe fallar. Ver
 | Bug inyectado (E3) | *Mutation testing*: medir si la regresión detecta errores |
 | Generadores aleatorios | (siguiente paso) riscv-dv o similar generan programas aleatorios y se comparan igual |
 
-En emulación (ZeBu, Palladium, Veloce) se usa la misma idea: el diseño corre millones de
+En emulación se usa la misma idea: el diseño corre millones de
 instrucciones; cuando algo falla, se toma la traza de ese punto, se reproduce en simulación
 y se convierte en una prueba dirigida para la regresión.
 
